@@ -1,11 +1,18 @@
-<div align="center">
+# Elemental Atlas
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An interactive periodic table and chemistry reference web application featuring detailed element properties, interactive Bohr models and electron shell diagrams, atomic emission spectra, ionization energy trends, comparative electronegativity scales, 3D crystal lattice structures, isotope breakdowns, a chemical reaction simulator, a molar mass calculator, and voice/sound feedback.
 
-  <h1>Built with AI Studio</h2>
+Live site: `https://<your-username>.github.io/<your-repo-name>/`
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Local Development
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+npm install
+npm run dev
+```
 
-</div>
+## Production Build
+
+```bash
+npm run build
+```

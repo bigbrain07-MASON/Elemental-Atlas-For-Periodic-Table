@@ -1,0 +1,6 @@
+{
+  "name": "Elemental Atlas",
+  "description": "Interactive periodic table of elements with live hover voice pronunciation and detailed atomic property summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
